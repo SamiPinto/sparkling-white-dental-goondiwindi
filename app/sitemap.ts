@@ -4,7 +4,7 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://www.sparklingwhitedental.com.au/goondiwindi-veneers/",
+      url: "https://veneers-goondiwindi.sparklingwhitedental.com.au/",
       changeFrequency: "monthly",
       priority: 1,
     },
